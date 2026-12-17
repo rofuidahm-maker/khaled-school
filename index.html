@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مدارس وأكاديمية التفوق | التعليم والإبداع</title>
+<meta name="description" content="مدارس وأكاديمية التفوق: بيئة تعليمية متقدمة من رياض الأطفال حتى الثانوية. سجّل الآن.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{fontFamily:{cairo:['Cairo','sans-serif']},colors:{navy:'#16288a',brand:'#2a55d6',sun:'#f5a30f',soft:'#f3f6ff'}}}}
+</script>
+<style>
+body{font-family:'Cairo',sans-serif;color:#1e2a4a}
+section[id]{scroll-margin-top:84px}
+.card{transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px -12px rgba(22,40,138,.35)}
+.nav-link.active{color:#2a55d6;border-bottom:3px solid #f5a30f}
+.hero-img{background:linear-gradient(160deg,#cfe0ff 0%,#eaf2ff 55%,#fde9bf 100%)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #f5a30f;outline-offset:2px}
+</style>
+</head>
+<body class="bg-white">
+
+<!-- الشريط العلوي -->
+<div class="bg-soft border-b border-blue-100 text-sm">
+  <div class="max-w-6xl mx-auto px-4 py-2 flex items-center justify-between gap-3">
+    <a href="tel:+967771826650" dir="ltr" class="font-semibold text-navy flex items-center gap-2">
+      <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11 11 0 003.4.55 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.2.2 2.3.55 3.4a1 1 0 01-.25 1z"/></svg>
+      +967 771 826 650
+    </a>
+    <a href="#contact" class="bg-sun hover:bg-amber-500 text-navy font-bold rounded-lg px-4 py-1.5 transition">سجّل الآن</a>
+  </div>
+</div>
+
+<!-- الهيدر -->
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-blue-100">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-3">
+      <img src="logo.png" alt="شعار مدارس وأكاديمية التفوق" class="h-11 w-auto" onerror="this.style.display='none'">
+      <span class="leading-tight">
+        <span class="block font-extrabold text-navy text-lg">مدارس وأكاديمية التفوق</span>
+        <span class="block text-[11px] text-slate-500">بناء الأجيال بالتعليم والإبداع</span>
+      </span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold" aria-label="القائمة الرئيسية">
+      <a class="nav-link py-5" href="#home">الرئيسية</a>
+      <a class="nav-link py-5" href="#stages">المراحل الدراسية</a>
+      <a class="nav-link py-5" href="#why">لماذا نحن</a>
+      <a class="nav-link py-5" href="#stats">إنجازاتنا</a>
+      <a class="nav-link py-5" href="#news">الأنشطة والأخبار</a>
+      <a class="nav-link py-5" href="#contact">اتصل بنا</a>
+    </nav>
+    <button id="menuBtn" class="lg:hidden p-2 rounded-lg border border-blue-100" aria-label="فتح القائمة" aria-expanded="false">
+      <svg class="w-6 h-6 text-navy" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav id="mobileMenu" class="hidden lg:hidden border-t border-blue-100 bg-white px-4 py-2 text-sm font-semibold" aria-label="قائمة الجوال">
+    <a class="block py-3 border-b border-slate-100" href="#home">الرئيسية</a>
+    <a class="block py-3 border-b border-slate-100" href="#stages">المراحل الدراسية</a>
+    <a class="block py-3 border-b border-slate-100" href="#why">لماذا نحن</a>
+    <a class="block py-3 border-b border-slate-100" href="#stats">إنجازاتنا</a>
+    <a class="block py-3 border-b border-slate-100" href="#news">الأنشطة والأخبار</a>
+    <a class="block py-3" href="#contact">اتصل بنا</a>
+  </nav>
+</header>
+
+<main>
+<!-- البانر -->
+<section id="home" class="bg-gradient-to-b from-white to-soft">
+  <div class="max-w-6xl mx-auto px-4 py-10 lg:py-16 grid lg:grid-cols-2 gap-10 items-center">
+    <div>
+      <span class="inline-block bg-amber-100 text-amber-800 text-xs font-bold rounded-full px-4 py-1.5 mb-5">التسجيل والقبول مفتوح للعام الدراسي الجديد</span>
+      <h1 class="text-4xl sm:text-5xl font-black text-navy leading-[1.3]">نُعدّ جيل المستقبل<br><span class="text-brand">بالعلم والإبداع</span></h1>
+      <p class="mt-5 text-slate-600 leading-8 max-w-lg">بيئة تعليمية ملهمة ومجهزة بأحدث التقنيات التربوية، نرافق أبناءكم من رياض الأطفال حتى الثانوية لبناء شخصية متوازنة وعقل مبدع.</p>
+      <div class="mt-7 flex flex-wrap gap-3">
+        <a href="#contact" class="bg-sun hover:bg-amber-500 text-navy font-extrabold rounded-xl px-7 py-3 shadow transition">التسجيل والقبول</a>
+        <a href="#news" class="border-2 border-brand text-brand hover:bg-brand hover:text-white font-bold rounded-xl px-7 py-3 transition">استكشف حرم المدرسة</a>
+      </div>
+      <ul class="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-600 font-semibold">
+        <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-sun"></span>مناهج متميزة ومعلمون مؤهلون</li>
+        <li class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-brand"></span>أنشطة صفية ولا صفية</li>
+      </ul>
+    </div>
+    <!-- لاستبدالها بصورة المدرسة: ضع <img src="hero.jpg" class="w-full h-full object-cover"> داخل الحاوية -->
+    <div class="hero-img rounded-3xl h-72 sm:h-96 relative overflow-hidden shadow-xl">
+      <svg viewBox="0 0 400 320" class="absolute inset-0 w-full h-full" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <circle cx="320" cy="60" r="34" fill="#f5a30f" opacity=".9"/>
+        <rect x="60" y="110" width="280" height="150" rx="6" fill="#fff"/>
+        <rect x="60" y="110" width="280" height="22" fill="#16288a"/>
+        <g fill="#8fb3ff"><rect x="80" y="150" width="40" height="34" rx="3"/><rect x="140" y="150" width="40" height="34" rx="3"/><rect x="220" y="150" width="40" height="34" rx="3"/><rect x="280" y="150" width="40" height="34" rx="3"/></g>
+        <rect x="177" y="196" width="46" height="64" rx="4" fill="#f5a30f"/>
+        <rect x="0" y="260" width="400" height="60" fill="#7bc27a"/>
+        <circle cx="120" cy="268" r="9" fill="#16288a"/><rect x="112" y="276" width="16" height="28" rx="6" fill="#2a55d6"/>
+        <circle cx="280" cy="268" r="9" fill="#f5a30f"/><rect x="272" y="276" width="16" height="28" rx="6" fill="#16288a"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- المراحل الدراسية -->
+<section id="stages" class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-extrabold text-navy">المراحل الدراسية</h2>
+      <p class="text-slate-500 mt-2">رحلة تعليمية متميزة تبدأ من الطفولة المبكرة حتى التخرج</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <article class="card rounded-2xl overflow-hidden border border-blue-100 bg-white">
+        <div class="h-32 bg-sun grid place-items-center"><svg class="w-14 h-14 text-white" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="4" y="12" width="7" height="8" rx="1"/><circle cx="16.5" cy="16" r="4"/><path d="M8 12V8l4-4 4 4"/></svg></div>
+        <div class="p-5"><h3 class="font-extrabold text-navy text-lg">رياض الأطفال</h3><p class="text-sm text-slate-600 leading-7 mt-1">تنمية مهارات الطفل بالتعلم باللعب، وغرس القيم والفضول المعرفي.</p></div>
+      </article>
+      <article class="card rounded-2xl overflow-hidden border border-blue-100 bg-white">
+        <div class="h-32 bg-brand grid place-items-center"><svg class="w-14 h-14 text-white" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+        <div class="p-5"><h3 class="font-extrabold text-navy text-lg">المرحلة الابتدائية</h3><p class="text-sm text-slate-600 leading-7 mt-1">تأسيس قوي في القراءة والكتابة والحساب والعلوم بأساليب حديثة.</p></div>
+      </article>
+      <article class="card rounded-2xl overflow-hidden border border-blue-100 bg-white">
+        <div class="h-32 bg-navy grid place-items-center"><svg class="w-14 h-14 text-white" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3"/></svg></div>
+        <div class="p-5"><h3 class="font-extrabold text-navy text-lg">المرحلة المتوسطة</h3><p class="text-sm text-slate-600 leading-7 mt-1">تطوير التفكير النقدي والتجريب العلمي واكتشاف الميول والمواهب.</p></div>
+      </article>
+      <article class="card rounded-2xl overflow-hidden border border-blue-100 bg-white">
+        <div class="h-32 bg-sky-500 grid place-items-center"><svg class="w-14 h-14 text-white" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 9l9-5 9 5-9 5-9-5zM7 11.5V16c0 1.5 2.2 3 5 3s5-1.5 5-3v-4.5"/></svg></div>
+        <div class="p-5"><h3 class="font-extrabold text-navy text-lg">المرحلة الثانوية</h3><p class="text-sm text-slate-600 leading-7 mt-1">إعداد أكاديمي متين للجامعة، وتوجيه مهني يرافق الطالب نحو هدفه.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- لماذا مدرستنا -->
+<section id="why" class="py-16 bg-soft">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-extrabold text-navy">لماذا مدرستنا؟</h2>
+      <p class="text-slate-500 mt-2">مزايا تجعلنا الخيار الأول لأولياء الأمور والطلاب</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="card bg-white rounded-2xl p-6 border border-blue-100"><div class="w-12 h-12 rounded-xl bg-blue-50 text-brand grid place-items-center mb-4"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div><h3 class="font-extrabold text-navy">بيئة آمنة ورعاية متكاملة</h3><p class="text-sm text-slate-600 leading-7 mt-1">إشراف تربوي دائم ومتابعة نفسية واجتماعية لكل طالب.</p></div>
+      <div class="card bg-white rounded-2xl p-6 border border-blue-100"><div class="w-12 h-12 rounded-xl bg-amber-50 text-sun grid place-items-center mb-4"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div><h3 class="font-extrabold text-navy">كادر تعليمي متميز</h3><p class="text-sm text-slate-600 leading-7 mt-1">معلمون وتربويون بخبرة عالية وتدريب مستمر.</p></div>
+      <div class="card bg-white rounded-2xl p-6 border border-blue-100"><div class="w-12 h-12 rounded-xl bg-blue-50 text-brand grid place-items-center mb-4"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3 class="font-extrabold text-navy">تعليم تقني متكامل</h3><p class="text-sm text-slate-600 leading-7 mt-1">دمج التكنولوجيا الحديثة والمعامل في العملية التعليمية.</p></div>
+      <div class="card bg-white rounded-2xl p-6 border border-blue-100"><div class="w-12 h-12 rounded-xl bg-amber-50 text-sun grid place-items-center mb-4"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11a2.8 2.8 0 00-4-4L4 15l0 5z"/></svg></div><h3 class="font-extrabold text-navy">أنشطة إبداعية ورياضية</h3><p class="text-sm text-slate-600 leading-7 mt-1">مسابقات وفنون ورياضة تنمّي المواهب وروح الفريق.</p></div>
+      <div class="card bg-white rounded-2xl p-6 border border-blue-100"><div class="w-12 h-12 rounded-xl bg-blue-50 text-brand grid place-items-center mb-4"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 12a3 3 0 100-6 3 3 0 000 6zM16 13a2.5 2.5 0 100-5 2.5 2.5 0 000 5zM2 20c0-3 3-5 6-5s6 2 6 5M14 15.5c3 0 6 1 6 4.5"/></svg></div><h3 class="font-extrabold text-navy">شراكة وتواصل مستمر</h3><p class="text-sm text-slate-600 leading-7 mt-1">تقارير دورية ولقاءات منتظمة مع أولياء الأمور.</p></div>
+      <div class="card bg-white rounded-2xl p-6 border border-blue-100"><div class="w-12 h-12 rounded-xl bg-amber-50 text-sun grid place-items-center mb-4"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div><h3 class="font-extrabold text-navy">برامج تعليمية معاصرة</h3><p class="text-sm text-slate-600 leading-7 mt-1">مناهج مطوّرة تواكب متطلبات المستقبل ومهارات القرن الحادي والعشرين.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- الإحصائيات -->
+<section id="stats" class="bg-navy text-white py-14">
+  <div class="max-w-6xl mx-auto px-4 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+    <div><div class="text-4xl font-black text-sun"><span class="count" data-to="1200">0</span>+</div><div class="font-bold mt-1">طالب وطالبة</div><p class="text-xs text-blue-200 mt-1">يتعلمون في بيئة تعليمية ملهمة</p></div>
+    <div><div class="text-4xl font-black text-sun"><span class="count" data-to="85">0</span>+</div><div class="font-bold mt-1">معلم ومعلمة</div><p class="text-xs text-blue-200 mt-1">من ذوي الخبرة والكفاءة</p></div>
+    <div><div class="text-4xl font-black text-sun"><span class="count" data-to="98">0</span>%</div><div class="font-bold mt-1">نسبة النجاح</div><p class="text-xs text-blue-200 mt-1">نتائج متميزة عامًا بعد عام</p></div>
+    <div><div class="text-4xl font-black text-sun"><span class="count" data-to="25">0</span>+</div><div class="font-bold mt-1">نشاط وفعالية</div><p class="text-xs text-blue-200 mt-1">سنويًا بين علمي وثقافي ورياضي</p></div>
+  </div>
+</section>
+
+<!-- الأخبار والأنشطة -->
+<section id="news" class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-extrabold text-navy">أخبار وأنشطة المدرسة</h2>
+      <p class="text-slate-500 mt-2">تابعوا أحدث الفعاليات والإنجازات لطلابنا</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-5">
+      <article class="card rounded-2xl overflow-hidden border border-blue-100">
+        <div class="h-44 bg-gradient-to-br from-brand to-sky-300 grid place-items-center"><svg class="w-14 h-14 text-white/90" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3"/></svg></div>
+        <div class="p-5"><h3 class="font-extrabold text-navy">معرض العلوم السنوي</h3><p class="text-sm text-slate-600 leading-7 mt-1">عرض الطلاب مشاريعهم العلمية وابتكاراتهم أمام الأهالي والزوار.</p><time class="block text-xs text-slate-400 mt-3">١٥ ديسمبر ٢٠٢٦</time></div>
+      </article>
+      <article class="card rounded-2xl overflow-hidden border border-blue-100">
+        <div class="h-44 bg-gradient-to-br from-sun to-amber-200 grid place-items-center"><svg class="w-14 h-14 text-white/90" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg></div>
+        <div class="p-5"><h3 class="font-extrabold text-navy">اليوم الرياضي السنوي</h3><p class="text-sm text-slate-600 leading-7 mt-1">منافسات رياضية وألعاب جماعية بمشاركة جميع المراحل الدراسية.</p><time class="block text-xs text-slate-400 mt-3">١٠ ديسمبر ٢٠٢٦</time></div>
+      </article>
+      <article class="card rounded-2xl overflow-hidden border border-blue-100">
+        <div class="h-44 bg-gradient-to-br from-navy to-brand grid place-items-center"><svg class="w-14 h-14 text-white/90" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="11" rx="2"/><circle cx="9" cy="12.5" r="1.5"/><circle cx="15" cy="12.5" r="1.5"/><path d="M12 7V4"/></svg></div>
+        <div class="p-5"><h3 class="font-extrabold text-navy">فريق الروبوت يتأهل</h3><p class="text-sm text-slate-600 leading-7 mt-1">تأهل فريق المدرسة للمرحلة النهائية في مسابقة الروبوت الوطنية.</p><time class="block text-xs text-slate-400 mt-3">٥ ديسمبر ٢٠٢٦</time></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- التواصل والتسجيل -->
+<section id="contact" class="py-16 bg-soft">
+  <div class="max-w-4xl mx-auto px-4">
+    <div class="text-center mb-8">
+      <h2 class="text-3xl font-extrabold text-navy">سجّل ابنك الآن</h2>
+      <p class="text-slate-500 mt-2">املأ البيانات وسيصلنا طلبك مباشرة عبر واتساب</p>
+    </div>
+    <form id="regForm" class="bg-white rounded-2xl border border-blue-100 shadow-sm p-6 grid sm:grid-cols-2 gap-4">
+      <label class="block text-sm font-bold text-navy">اسم ولي الأمر
+        <input required name="parent" class="mt-1 w-full rounded-xl border border-slate-200 px-4 py-3 font-normal" placeholder="الاسم الكامل"></label>
+      <label class="block text-sm font-bold text-navy">اسم الطالب
+        <input required name="student" class="mt-1 w-full rounded-xl border border-slate-200 px-4 py-3 font-normal" placeholder="اسم الطالب"></label>
+      <label class="block text-sm font-bold text-navy">المرحلة الدراسية
+        <select name="stage" class="mt-1 w-full rounded-xl border border-slate-200 px-4 py-3 font-normal bg-white">
+          <option>رياض الأطفال</option><option>المرحلة الابتدائية</option><option>المرحلة المتوسطة</option><option>المرحلة الثانوية</option>
+        </select></label>
+      <label class="block text-sm font-bold text-navy">رقم الهاتف
+        <input required name="phone" type="tel" dir="ltr" class="mt-1 w-full rounded-xl border border-slate-200 px-4 py-3 font-normal text-right" placeholder="+967 ..."></label>
+      <label class="block text-sm font-bold text-navy sm:col-span-2">ملاحظات (اختياري)
+        <textarea name="note" rows="3" class="mt-1 w-full rounded-xl border border-slate-200 px-4 py-3 font-normal"></textarea></label>
+      <div class="sm:col-span-2 flex flex-wrap gap-3">
+        <button type="submit" class="bg-sun hover:bg-amber-500 text-navy font-extrabold rounded-xl px-8 py-3 transition">إرسال الطلب عبر واتساب</button>
+        <a href="https://wa.me/967771826650" target="_blank" rel="noopener" class="border-2 border-brand text-brand hover:bg-brand hover:text-white font-bold rounded-xl px-8 py-3 transition">تحدث معنا مباشرة</a>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- الفوتر -->
+<footer class="bg-navy text-blue-100">
+  <div class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-4 gap-8 text-sm">
+    <div>
+      <div class="flex items-center gap-3 mb-3">
+        <img src="logo.png" alt="شعار المدرسة" class="h-12 w-auto bg-white rounded-lg p-1" onerror="this.style.display='none'">
+        <span class="font-extrabold text-white text-lg leading-tight">مدارس وأكاديمية التفوق</span>
+      </div>
+      <p class="leading-7 text-blue-200">نبني جيلًا متميزًا بالعلم والقيم والإبداع.</p>
+    </div>
+    <div>
+      <h4 class="font-extrabold text-white mb-3">روابط سريعة</h4>
+      <ul class="space-y-2">
+        <li><a class="hover:text-sun" href="#home">الرئيسية</a></li>
+        <li><a class="hover:text-sun" href="#stages">المراحل الدراسية</a></li>
+        <li><a class="hover:text-sun" href="#why">لماذا نحن</a></li>
+        <li><a class="hover:text-sun" href="#news">الأنشطة والأخبار</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-extrabold text-white mb-3">تواصل معنا</h4>
+      <ul class="space-y-2">
+        <li><a href="tel:+967771826650" dir="ltr" class="hover:text-sun inline-block">+967 771 826 650</a></li>
+        <li><a href="https://wa.me/967771826650" target="_blank" rel="noopener" class="hover:text-sun">واتساب</a></li>
+        <li>أوقات الدوام: من الأحد إلى الخميس</li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-extrabold text-white mb-3">موقعنا على الخريطة</h4>
+      <!-- لتفعيل الخريطة: استبدل الرابط بموقع المدرسة من Google Maps -->
+      <a href="https://www.google.com/maps/search/?api=1&query=مدارس+وأكاديمية+التفوق" target="_blank" rel="noopener" class="block rounded-xl bg-blue-900/60 border border-blue-400/30 h-28 grid place-items-center hover:border-sun transition">
+        <span class="flex flex-col items-center gap-1 font-bold text-white">
+          <svg class="w-7 h-7 text-sun" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 119.5 9 2.5 2.5 0 0112 11.5z"/></svg>
+          افتح الموقع في الخرائط
+        </span>
+      </a>
+    </div>
+  </div>
+  <div class="border-t border-blue-400/20 py-4 text-center text-xs text-blue-200">© <span id="yr">2026</span> مدارس وأكاديمية التفوق. جميع الحقوق محفوظة.</div>
+</footer>
+
+<a href="https://wa.me/967771826650" target="_blank" rel="noopener" aria-label="واتساب" class="fixed bottom-5 left-5 z-50 w-14 h-14 rounded-full bg-green-500 hover:bg-green-600 text-white grid place-items-center shadow-lg transition">
+  <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.2 14.2c-.2.6-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.100-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.200c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.2.1.300 0 .5l-.4.600c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l2 .9c.3.100.5.200.5.300.1.200.1.800-.1 1.300z"/></svg>
+</a>
+
+<script>
+const WA='967771826650';
+// القائمة في الجوال
+const mb=document.getElementById('menuBtn'),mm=document.getElementById('mobileMenu');
+mb.addEventListener('click',()=>{const o=mm.classList.toggle('hidden');mb.setAttribute('aria-expanded',String(!o))});
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mm.classList.add('hidden');mb.setAttribute('aria-expanded','false')}));
+// تمييز الرابط النشط
+const links=[...document.querySelectorAll('nav a.nav-link')];
+const secs=links.map(l=>document.querySelector(l.getAttribute('href')));
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-40% 0px -55% 0px'});
+secs.forEach(s=>s&&spy.observe(s));
+// عدّاد الإحصائيات
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const co=new IntersectionObserver((es,ob)=>es.forEach(e=>{
+  if(!e.isIntersecting)return;ob.unobserve(e.target);
+  const el=e.target,to=+el.dataset.to;
+  if(reduce){el.textContent=to.toLocaleString('en');return}
+  const t0=performance.now(),d=1400;
+  (function tick(t){const p=Math.min((t-t0)/d,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3))).toLocaleString('en');if(p<1)requestAnimationFrame(tick)})(t0);
+}),{threshold:.6});
+document.querySelectorAll('.count').forEach(c=>co.observe(c));
+// نموذج التسجيل -> واتساب
+document.getElementById('regForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const f=new FormData(e.target);
+  const msg=`السلام عليكم، أرغب بالتسجيل في مدارس وأكاديمية التفوق.\nولي الأمر: ${f.get('parent')}\nالطالب: ${f.get('student')}\nالمرحلة: ${f.get('stage')}\nالهاتف: ${f.get('phone')}\nملاحظات: ${f.get('note')||'-'}`;
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,'_blank');
+});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
